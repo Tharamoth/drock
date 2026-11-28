@@ -1,18 +1,27 @@
-# geomodcalc roadmap
+# Drock roadmap
 
 Status: agreed plan, 28 November 2026. No code is written yet.
 
 ## 1. Goal
 
-geomodcalc is a free, open-source Python library. It makes Leapfrog calculations that classify drillhole intervals.
+Drock is a free, open-source Python library. It makes Leapfrog calculations that classify drillhole intervals.
 
-A user types `pip install geomodcalc`. Then the user can:
+A user types `pip install drock`. Then the user can:
 
 1. Read a classification diagram from ioGAS or from a simple file.
 2. Make fields from automated groups in the data.
 3. Draw or change fields on the data in a simple editor.
 4. Get the Leapfrog calculations as a text file or as a `.lfcalc` file.
 5. Check the results in Python and in a simple viewer before they go into Leapfrog.
+
+### Name
+
+| Use | Name |
+|---|---|
+| Name in text and documents | Drock |
+| Package (what you install) | `pip install drock` |
+| Name in Python (what you import) | `import drock` |
+| Command in the terminal | `drock` |
 
 There are two ways to use it:
 
@@ -64,7 +73,7 @@ We do not ship published diagrams. We test with files that the project owner sup
 |---|---|---|
 | Text file | 0.1 | The user copies each item into Leapfrog by hand. |
 | Check report (CSV) | 0.1 | The class of each sample, calculated in Python. |
-| `.lfcalc` file | 0.2 | Experimental. It uses Pollywog. Optional extra: `pip install geomodcalc[lfcalc]`. |
+| `.lfcalc` file | 0.2 | Experimental. It uses Pollywog. Optional extra: `pip install drock[lfcalc]`. |
 | Add items to an existing `.lfcalc` | Future | |
 
 ### 4.3 Viewer
@@ -131,7 +140,7 @@ Steps for meaning B:
 ## 7. Package structure
 
 ```
-geomodcalc/
+drock/
   model.py        diagram, axis, field, calculation set
   geometry.py     point-in-field test and distance
   readers/        iogas.py, fields.py, data.py
@@ -184,11 +193,11 @@ The repository is public. Everything that we push is public, and it stays in the
 
 > **Disclaimer**
 >
-> geomodcalc is an independent open-source project. Seequent or Bentley Systems did not make it. They do not support, approve or sponsor it.
+> Drock is an independent open-source project. Seequent or Bentley Systems did not make it. They do not support, approve or sponsor it.
 >
 > Leapfrog, Leapfrog Geo and ioGAS are trademarks of their owners. We use these names only to say which software the tool works with.
 >
-> The `.lfcalc` format is not public. geomodcalc writes it through Pollywog, which is a separate open-source library. Leapfrog updates can break this function at any time.
+> The `.lfcalc` format is not public. Drock writes it through Pollywog, which is a separate open-source library. Leapfrog updates can break this function at any time.
 >
 > This software has no warranty (see LICENSE). You must check all results before you use them. A qualified geologist must approve any result that is used in resource models or public reports.
 >
