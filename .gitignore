@@ -1,0 +1,43 @@
+# ---- Publish safety: real files never go to the public repository ----
+# Put all real project files in private/ on your computer.
+private/
+
+# Data and project files are blocked everywhere ...
+*.csv
+*.xlsx
+*.xls
+*.xml
+*.lfcalc
+*.lfproj
+*.lfview
+*.gas
+*.txt
+
+# ... except made-up files in these two folders.
+!tests/fixtures/**
+!examples/**
+
+# Python package files that must stay
+!requirements*.txt
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---- Editors and system ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
+
+# ---- Private Claude instructions ----
+CLAUDE.local.md
