@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend  = "setuptools.build_meta"
+
+[project]
+name = "drock"
+dynamic = ["version"]
+description = "Makes Leapfrog calculations from classification diagrams"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages =["drock"]
+
+[tool.setuptools.dynamic]
+version = {attr = "drock.__version__"}
