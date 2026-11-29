@@ -1,4 +1,4 @@
-"""Drock: makes Leapfrog calculations from classificatin diagrams.
+"""Drock: makes Leapfrog calculations from classification diagrams.
 
 Drock is not made, supported or approved by Seequent or Bentley Systems.
 """
