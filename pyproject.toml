@@ -16,3 +16,6 @@ packages =["drock"]
 
 [tool.setuptools.dynamic]
 version = {attr = "drock.__version__"}
+
+[project.optional-dependencies]
+test = ["pytest"]
