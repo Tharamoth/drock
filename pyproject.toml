@@ -19,3 +19,4 @@ version = {attr = "drock.__version__"}
 
 [project.optional-dependencies]
 test = ["pytest"]
+dev = ["pre-commit"]
