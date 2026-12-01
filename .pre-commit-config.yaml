@@ -1,0 +1,14 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: detect-private-key
+      - id: check-added-large-files
+  - repo: local
+    hooks:
+      - id: no-data-files
+        name: data files only in tests/fixtures/ or examples/
+        language: fail
+        entry: "Data file outside tests/fixtures/ or examples/. Real data stays in private/."
+        files: '\.(csv|xlsx?|xml|lfcalc|lfproj|lfview|gas|txt)$'
+        exclude: '^(tests/fixtures|examples)/|requirements.*\.txt$'
